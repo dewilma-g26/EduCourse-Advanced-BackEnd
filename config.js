@@ -1,0 +1,3 @@
+module.exports = {
+  SECRET_KEY: "EDUCOURSE_SUPER_SECRET_2025"
+};
